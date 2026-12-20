@@ -16,7 +16,7 @@ The lists are updated daily via a scheduled GitHub Action.
 └── iplists/
     │
     ├── ahrefsbot.ips
-    │   IP-Addresses used by the AhrefsBot Crawler
+    │   IP-Addresses used by the AhrefsBot and YepBot Crawler
     │   
     ├── applebot.ips
     │   IP-Addesses used by the Apple Crawler
